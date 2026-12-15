@@ -1,0 +1,6 @@
+andas
+numpy
+matplotlib 
+seaborn
+scikit-learn
+requests
